@@ -1,0 +1,13 @@
+
+spring:
+    datasource:
+        username: root
+        password: Mysql12345()_
+        url: jdbc:mysql://localhost:3306/crud_project
+        driver-class-name: com.mysql.cj.jdbc.Driver
+    jpa:
+      hibernate:
+       ddl-auto: update
+      show-sql: true
+server:
+  port: 8181
